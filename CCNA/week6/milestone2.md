@@ -37,10 +37,8 @@ This casebook will be successful when it:
 
 ### Response to Milestone 1 feedback
 
-**Milestone 1 feedback:** [Add the actual feedback here.]  
-**What I changed:** [Explain the change you made in response.]  
-
-For example, if the feedback asked for a narrower scope, I could explain that this draft focuses on interpreting course evidence and documenting next checks. I would keep that example only if it matches the feedback I actually received.
+**Milestone 1 feedback:** none, I did not complete milestone 1 on time.
+**What I changed:** I completed Milestone 2 properly. 
 
 ## 2. Evidence index
 
