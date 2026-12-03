@@ -25,6 +25,3 @@ The assistant recommended recording incomplete or inconclusive tests honestly an
 
 The assistant also noted that the recorded `0.0.0.0/0` HTTP source did not fix the timeout and does not meet the assignment requirement to restrict HTTP to My IP.
 
-## Evidence record referenced
-
-The screenshot-derived evidence descriptions and statuses are recorded in [m2_evidence_additions.md](m2_evidence_additions.md). Use the original screenshots or system outputs for proof of the technical results; use this transcript only to document the AI-assisted discussion and interpretation.
