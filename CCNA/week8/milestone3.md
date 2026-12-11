@@ -115,9 +115,9 @@ My plan from Milestone 2 was:
 | Confirm instructor access to all three portfolio drafts and verify public links and redactions. | Ada Niple | Dec 13, 2026 |
 
 **Portfolio review drafts** · These links open the identified drafts for account-authorized review. Original evidence and full private AI exchanges belong in Blackboard.
-
-put links here
-
+Orginizational: https://github.com/adanipleq/Cybersecurity-Playbook/blob/main/CCNA/evidence/cyber-hygiene-evidence.md
+Connection: https://github.com/adanipleq/Cybersecurity-Playbook/blob/main/CCNA/evidence/evidence1.md
+System:  https://github.com/adanipleq/Cybersecurity-Playbook/blob/main/CCNA/evidence/frothly-sign-in-evidence.md
 Repository URL supplied for the portfolio: [github.com/adanipleq/Cybersecurity-Playbook](https://github.com/adanipleq/Cybersecurity-Playbook).
 
 ### Public/private evidence map
