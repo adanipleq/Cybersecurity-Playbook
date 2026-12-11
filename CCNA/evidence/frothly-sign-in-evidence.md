@@ -4,8 +4,6 @@
 **Source** · Week 4, Activity 4.2, *Through the Looking Glass*. My activity record is `Niple_W4_Activity42.pdf`, page 1. Milestone 2 used the IDs below.  
 **How I got the evidence** · I read the Splunk views supplied in the walkthrough. The course showed the search and its results.
 
-[Milestone 1 investigation plan](../organizational-security/milestone-1/README.md)
-
 ## SPL-01
 
 **What I checked.** I started with the Azure sign-in records for the lab IP address on August 20, 2018. The walkthrough used `sourcetype=ms:aad:signin`. My private activity record contains the full IP and account names.
