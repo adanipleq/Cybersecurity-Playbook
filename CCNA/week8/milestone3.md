@@ -116,9 +116,7 @@ My plan from Milestone 2 was:
 
 **Portfolio review drafts** · These links open the identified drafts for account-authorized review. Original evidence and full private AI exchanges belong in Blackboard.
 
-1. [System Security · Choosing Security Data and Interpreting Searches](https://chatgpt.com/library?file_id=libfile_9fe249e1e9d4819195304f2469464d3c&account_id=31243ca8-5a9b-4b36-9756-ab51edd30606)
-2. [Connection Security · Reading Telnet, SSH, and Web Traffic in Wireshark](https://chatgpt.com/library?file_id=libfile_ab6669404e4481919516152754ffbb45&account_id=31243ca8-5a9b-4b36-9756-ab51edd30606)
-3. [Organizational Security · Triage and Escalation Handoff](https://chatgpt.com/library?file_id=libfile_e3609f7c8e4c8191a0b19823b0c3a0d8&account_id=31243ca8-5a9b-4b36-9756-ab51edd30606)
+put links here
 
 Repository URL supplied for the portfolio: [github.com/adanipleq/Cybersecurity-Playbook](https://github.com/adanipleq/Cybersecurity-Playbook).
 
