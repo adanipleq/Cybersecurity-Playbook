@@ -3,7 +3,6 @@
 **Author** · Ada Niple  
 **Source** · Week 6, *Evaluate Vulnerabilities*, `Niple_W6_427LAB.docx`, Part 2E, page 3. My Milestone 2 draft also names the dated sample report and reference pages used for these entries.
 
-[Milestone 1 investigation plan](README.md)
 
 | Milestone 2 ID | What I documented | What the source can tell me |
 | --- | --- | --- |
@@ -13,4 +12,3 @@
 
 **How this supports Milestone 1.** It gives me a rule I can use when writing up Kevin’s sign-in. I should name the source and say exactly what it shows. Just as a finding in a sample report can’t prove an attack, one failed sign-in can’t tell me who typed the password.
 
-**Sources from my Milestone 2 draft** · [February 4, 2024 sample report, section 10, table 7](https://mccmeetingspublic.blob.core.usgovcloudapi.net/mangumok-meet-4e68e0eeaa63422eba40bf865ed5bbf1/ITEM-Attachment-001-53fe281a5382435b88a0fbb825f6fed9.pdf) · [Tenable reference for Sun ONE](https://www.tenable.com/plugins/nessus/11658) · [Tenable reference for SSH Terrapin](https://www.tenable.com/plugins/nessus/187315)
