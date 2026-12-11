@@ -1,4 +1,5 @@
 SOC Analyst Casebook — Milestone 3
+
 Author: Ada Niple
 Course: Cisco CCNA / Cybersecurity coursework
 Status: Working analysis draft - not final product
