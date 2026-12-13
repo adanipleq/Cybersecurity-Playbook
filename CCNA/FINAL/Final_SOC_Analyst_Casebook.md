@@ -1,4 +1,3 @@
-[Niple_Final_SOC_Casebook.md](https://github.com/user-attachments/files/36277901/Niple_Final_SOC_Casebook.md)
 # Final SOC Analyst Casebook
 
 **Ada Niple** · Cisco CCNA Security · Autumn 2026  
